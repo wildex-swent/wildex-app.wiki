@@ -1,4 +1,3 @@
-# Sprint Workflow and Responsibilities
 
 This page explains how our sprints are organized, the role of the Sprint Master (SM) and Product Owner (PO), and how to manage the weekly wiki updates.
 
