@@ -25,5 +25,3 @@ Welcome to the wildex-app wiki! This wiki contains all the documentation, proces
 2. Review **Risk Planning** to anticipate potential challenges.
 3. Check **Sprint Planning & Tracking** to view records of Sprints, including goals, decisions, and time estimates.  
 4. Keep the wiki updated with any new decisions or changes to maintain a single source of truth for the team.
-
-This wiki is a living document and should be updated regularly as the project evolves. Always link new decisions or important notes here to ensure everyone stays aligned.
