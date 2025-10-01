@@ -7,7 +7,7 @@
 - [Scrum Roles Rotation](Scrum-Roles-Rotation)
 
 ## Risk Planning
-- [Risk Identification and Evaluation](Risk-Identification)
+- [Risk Identification and Evaluation](Risk-Identification-and-Evaluation)
 
 ## Sprint Planning & Tracking
 - [Sprint Workflow and Responsibilities](Sprint-Workflow-and-Responsibilities)
