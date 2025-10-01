@@ -1,0 +1,18 @@
+# Wildex Wiki
+
+## Process
+- [Code Review Process](Code-Review-Process)
+- [Communication Protocol](Communication-Protocol)
+- [Branch Naming Conventions](Branch-Naming-Conventions)
+- [Scrum Roles Rotation](Scrum-Roles-Rotation)
+
+## Risk Planning
+- [Risk Identification and Evaluation](Risk-Identification)
+
+## Sprint Planning & Tracking
+- [Sprint Workflow and Responsibilities](Sprint-Workflow-and-Responsibilities)
+- [Sprint Overview](Sprint-Overview)
+
+---
+
+[🏠 Home](Home)
