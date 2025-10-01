@@ -1,4 +1,3 @@
-# Sprint Overview
 
 This page links to all weekly Sprints for Wildex.
 
