@@ -1,4 +1,3 @@
-# Branch Naming Conventions
 
 Clear branch names help everyone understand work in progress.
 
