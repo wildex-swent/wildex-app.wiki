@@ -1,5 +1,3 @@
-# Risk Identification and Evaluation
-
 This document lists possible risks for the Wildex project, how serious they are, how likely they are to happen, and how we plan to handle them.
 
 | Risk | Description | Impact | Likelihood | How to Handle | Notes |
