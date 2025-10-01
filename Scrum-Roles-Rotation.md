@@ -1,4 +1,3 @@
-# Scrum Roles Rotation
 
 To ensure everyone practices both roles, each team member will act as **Scrum Master (SM)** and **Product Owner (PO)** at least once during the project.  
 Since we have **7 members and 11 weeks**, some members take on a second rotation to cover all sprints.  
