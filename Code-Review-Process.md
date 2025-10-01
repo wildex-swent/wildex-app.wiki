@@ -1,4 +1,4 @@
-# Code Review Process
+All code changes should go through a PR. This ensures changes are **reviewed, tested, and clear** before merging.
 
 ## Pull Request (PR) Guidelines
 - Keep PRs **small and focused** on a single feature or bugfix.
