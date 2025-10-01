@@ -16,7 +16,8 @@ Welcome to the wildex-app wiki! This wiki contains all the documentation, proces
 - [Risk Identification and Evaluation](Risk-Identification-and-Evaluation) - Document potential risks early and assess them.
 
 ### 3. Sprint Planning & Tracking
-- [Sprint Overview](Sprint-Overview) – Links to all individual Sprints and their notes.
+- [Sprint Workflow and Responsibilities](Sprint-Workflow-and-Responsibilities) - Overview of sprint workflow and team roles.
+- [Sprint Overview](Sprint-Overview) - Links to all individual Sprints and their notes.
 
 ---
 
