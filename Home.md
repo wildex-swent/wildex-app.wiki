@@ -1,4 +1,3 @@
-# Home
 
 Welcome to the wildex-app wiki! This wiki contains all the documentation, processes, and guidelines to help our team work efficiently throughout the project.
 
