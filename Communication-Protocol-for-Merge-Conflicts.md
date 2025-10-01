@@ -1,4 +1,4 @@
-# Communication Protocol for Merge Conflicts
+Guidelines to keep the team coordinated and avoid issues when merging or updating code.
 
 ## General Rules
 - Always pull the main branch before pushing your change.
