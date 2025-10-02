@@ -12,7 +12,7 @@ Welcome to the wildex-app wiki! This wiki contains all the documentation, proces
 - [Scrum Roles Rotation](Scrum-Roles-Rotation) - How team members rotate between Scrum Master and Product Owner roles.
 
 ### 2. Risk Planning
-- [Risk Identification and Evaluation](Risk-Identification-and-Evaluation) - Document potential risks early and assess them.
+- [Risk Identification and Evaluation](Risk-Identification-and-Evaluation) - Potential risks and their assessments.
 
 ### 3. Sprint Planning & Tracking
 - [Sprint Workflow and Responsibilities](Sprint-Workflow-and-Responsibilities) - Overview of sprint workflow and team roles.
