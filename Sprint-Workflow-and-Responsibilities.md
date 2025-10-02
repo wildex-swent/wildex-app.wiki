@@ -1,5 +1,5 @@
 
-This page explains how our sprints are organized, the role of the Sprint Master (SM) and Product Owner (PO), and how to manage the weekly wiki updates.
+This page explains how our sprints are organized, the role of the Scrum Master (SM) and Product Owner (PO), and how to manage the weekly wiki updates.
 
 ## Sprint Cycle Overview
 
@@ -11,7 +11,7 @@ Each sprint lasts one week and includes:
 
 ## Roles
 
-### Sprint Master (SM)
+### Scrum Master (SM)
 - Changes weekly.  
 - Facilitates stand-ups during their sprint.  
 - Leads the **Sprint Review** at the end of the sprint.  
@@ -25,7 +25,7 @@ Each sprint lasts one week and includes:
 
 ## Sprint Review Meeting (End of Sprint N)
 
-The Sprint Master of Sprint N:
+The Scrum Master of Sprint N:
 
 - Guides discussion on achievements, completed tasks, and blockers.  
 - Reviews whether the Sprint Goal was met.  
