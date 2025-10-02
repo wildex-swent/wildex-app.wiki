@@ -2,7 +2,7 @@
 
 ## Process
 - [Code Review Process](Code-Review-Process)
-- [Communication Protocol for Merge Conflicts](Communication-Protocol-for-Merge-Conflicts)
+- [Communication Protocol](Communication-Protocol)
 - [Branch Naming Conventions](Branch-Naming-Conventions)
 - [Scrum Roles Rotation](Scrum-Roles-Rotation)
 
