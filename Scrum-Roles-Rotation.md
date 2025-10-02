@@ -6,8 +6,8 @@ The table below shows the full assignment plan.
 | Sprint | Scrum Master | Product Owner |
 |--------|--------------|---------------|
 | 1      | Rania        | Zeyneb        |
-| 2      | Stéphane     | Youssef       |
-| 3      | Leonard      | Jonathan      |
+| 2      | Leonard     | Youssef       |
+| 3      | Stéphane      | Jonathan      |
 | 4      | Martin       | Rania         |
 | 5      | Zeyneb       | Stéphane      |
 | 6      | Youssef      | Leonard       |
@@ -15,4 +15,3 @@ The table below shows the full assignment plan.
 | 8      | Rania        | Youssef       |
 | 9      | Zeyneb       | Leonard       |
 | 10     | Stéphane     | Jonathan      |
-| 11     | Martin       | Rania         |
