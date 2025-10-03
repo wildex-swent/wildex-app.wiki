@@ -3,9 +3,9 @@ Clear branch names help everyone understand work in progress.
 
 ## Feature Branches
 
-`feature/<short-description>`
+`feature/<issue-number>-<short-description>`
 
-Example: `feature/user-authentication`
+Example: `feature/123-user-authentication`
 
 ## Bugfix Branches
 
