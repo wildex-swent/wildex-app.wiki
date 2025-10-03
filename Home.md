@@ -24,6 +24,6 @@ Welcome to the wildex-app wiki! This wiki contains all the documentation, proces
 ### How to Use This Wiki
 1. Start with **Process** pages to understand coding and team workflows.
 2. Check the [Scrum Roles Rotation](Scrum-Roles-Rotation) page to see if it’s your turn to be the Scrum Master or Product Owner.
-3. Review **Risk Planning** to anticipate potential challenges.
+3. Review [Risk Planning](Risk-Identification-and-Evaluation) to anticipate potential challenges.
 4. Check the [Sprint Overview](Sprint-Overview) to view weekly records of our **Stand-up meetings**, **team introspections** as well as the **individual introspections** of each team member.
 5. Keep the wiki updated with any new decisions or changes to maintain a single source of truth for the team.
