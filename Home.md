@@ -9,6 +9,7 @@ Welcome to the wildex-app wiki! This wiki contains all the documentation, proces
 - [Code Review Process](Code-Review-Process) - How to submit and review code, best practices, and workflow.
 - [Communication Protocol](Communication-Protocol) - Guidelines for handling complex merges or potential conflicts.
 - [Branch Naming Conventions](Branch-Naming-Conventions) - Standardized naming for feature, bugfix, and other branches.
+- [Commit Naming Conventions](Commit-Naming-Conventions) - Standardized naming for commit messages.
 - [Scrum Roles Rotation](Scrum-Roles-Rotation) - How team members rotate between Scrum Master and Product Owner roles.
 
 ### 2. Risk Planning
