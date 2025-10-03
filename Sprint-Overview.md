@@ -1,13 +1,9 @@
+This page provides an overview of our sprint progress, including weekly stand-up meeting reports, team introspective reflections, and individual retrospectives. Use the links below to access the latest reports which help us track our goals and identify improvements.
 
-This page links to all weekly Sprints for Wildex.
+## Stand-up meetings 
 
-- [Sprint 1](Sprint-1) 
-- [Sprint 2](Sprint-2) 
-- [Sprint 3](Sprint-3) 
-- [Sprint 4](Sprint-4) 
-- [Sprint 5](Sprint-5) 
-- [Sprint 6](Sprint-6)
-- [Sprint 7](Sprint-7)
-- [Sprint 8](Sprint-8)
-- [Sprint 9](Sprint-9)
-- [Sprint 10](Sprint-10)
+
+## Team Retrospectives
+
+
+## Individual Retrospectives
