@@ -11,7 +11,7 @@ This page provides an overview of our sprint progress, including weekly stand-up
 ## Individual Retrospectives
 - [Rania](https://docs.google.com/spreadsheets/d/1bQAPO0PqwINZxtuDvNGHEK72yuK0OLsRSIKuEIxSrKc/edit?usp=sharing)
 - [Zeyneb]()
-- [Youssef]()
+- [Youssef](https://docs.google.com/spreadsheets/d/1ZdKiUcfm15P0nRjAcaAA_V0u7EsbV93WwQMBn6I_COg/edit?gid=0#gid=0)
 - [Martin]()
 - [Leonard]()
 - [Stéphane]()
