@@ -10,7 +10,7 @@ This page provides an overview of our sprint progress, including weekly stand-up
 
 ## Individual Retrospectives
 - [Rania](https://docs.google.com/spreadsheets/d/1bQAPO0PqwINZxtuDvNGHEK72yuK0OLsRSIKuEIxSrKc/edit?usp=sharing)
-- [Zeyneb]()
+- [Zeyneb](https://docs.google.com/spreadsheets/d/1MgJBeTtTNch7sd4DmodQOXQs-K-7LR6LSf3QUJZk2hM/edit?gid=0#gid=0)
 - [Youssef](https://docs.google.com/spreadsheets/d/1ZdKiUcfm15P0nRjAcaAA_V0u7EsbV93WwQMBn6I_COg/edit?gid=0#gid=0)
 - [Martin](https://docs.google.com/spreadsheets/d/1EPNcugOIsBjc4BKiFyw1NrM3tX_A6uJYkGInyvg55vI/edit?usp=sharing)
 - [Leonard](https://docs.google.com/spreadsheets/d/1rimXkgxhHa0iS9RVguGMrt4nhFkl3zo6vrGEKzpEw1Y/edit?pli=1&gid=0#gid=0)
