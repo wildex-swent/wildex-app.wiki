@@ -15,4 +15,4 @@ This page provides an overview of our sprint progress, including weekly stand-up
 - [Martin]()
 - [Leonard]()
 - [Stéphane]()
-- [Jonathan](https://docs.google.com/spreadsheets/d/1Zvfk-e8ud2JS7aSrzbB6PvMwZMKHZJ5dGX_2d9H3n_c/edit?usp=sharing)
+- [Jonathan](https://docs.google.com/spreadsheets/d/1HOoVtlTR25b4CXg3sLz4tnfCEaXfNA7Z4gIz3XJZ9U8/edit?usp=sharing)
