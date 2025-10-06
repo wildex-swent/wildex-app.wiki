@@ -4,6 +4,7 @@
 - [Code Review Process](Code-Review-Process)
 - [Communication Protocol](Communication-Protocol)
 - [Branch Naming Conventions](Branch-Naming-Conventions)
+- [Commit Naming Conventions](Commit-Naming-Conventions)
 - [Scrum Roles Rotation](Scrum-Roles-Rotation)
 
 ## Risk Planning
