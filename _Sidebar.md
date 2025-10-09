@@ -6,6 +6,7 @@
 - [Branch Naming Conventions](Branch-Naming-Conventions)
 - [Commit Naming Conventions](Commit-Naming-Conventions)
 - [Scrum Roles Rotation](Scrum-Roles-Rotation)
+- [App Versions Overview (Beta)](App-Versions-Overview)
 
 ## Risk Planning
 - [Risk Identification and Evaluation](Risk-Identification-and-Evaluation)
