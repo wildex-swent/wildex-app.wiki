@@ -11,7 +11,6 @@ Welcome to the wildex-app wiki! This wiki contains all the documentation, proces
 - [Branch Naming Conventions](Branch-Naming-Conventions) - Standardized naming for feature, bugfix, and other branches.
 - [Commit Naming Conventions](Commit-Naming-Conventions) - Standardized naming for commit messages.
 - [Scrum Roles Rotation](Scrum-Roles-Rotation) - How team members rotate between Scrum Master and Product Owner roles.
-- [App Versions Overview (Beta)](App-Versions-Overview) - General idea on how the app should progress over sprints
 
 ### 2. Risk Planning
 - [Risk Identification and Evaluation](Risk-Identification-and-Evaluation) - Potential risks and their assessments.
