@@ -16,5 +16,8 @@
 - [Sprint Overview](Sprint-Overview)
 
 ---
+### Major Wiki updates
+- **[2025-10-10]** Updated [Code Review Process](Code-Review-Process) with new examples, clarified steps, and removed unnecessary content.
+---
 
 [🏠 Home](Home)
