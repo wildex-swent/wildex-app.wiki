@@ -6,7 +6,7 @@ Welcome to the wildex-app wiki! This wiki contains all the documentation, proces
 ## Table of Contents
 
 ### 1. Process
-- [Code Review Process](Code-Review-Process) - How to submit and review code, best practices, and workflow.
+- [Code Review Process](Code-Review-Process) - How to submit and review a PR, best practices, and workflow.
 - [Communication Protocol](Communication-Protocol) - Guidelines for handling complex merges or potential conflicts.
 - [Branch Naming Conventions](Branch-Naming-Conventions) - Standardized naming for feature, bugfix, and other branches.
 - [Commit Naming Conventions](Commit-Naming-Conventions) - Standardized naming for commit messages.
