@@ -12,10 +12,6 @@ All code changes should go through a PR. This ensures changes are **reviewed, te
 
 ### Example PR
 ```markdown
-# Title:
-Add offline caching for animal sightings
-
-# Description:
 ## Purpose of the change
 This PR implements offline caching for animal sightings, allowing users to view their previously recorded sightings even without an internet connection. Data is cached locally on the device and synced automatically when the app reconnects.
 
