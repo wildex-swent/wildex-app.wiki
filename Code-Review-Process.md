@@ -7,6 +7,7 @@ All code changes should go through a PR. This ensures changes are **reviewed, te
   - Related issues (`Closes #42`) or (`Related to #42` if it still doesn't close it)
   - Trade-offs or known limitations (Optional, if available)
   - How to test
+  - Additional Remarks (Optional)
 - Include **unit/integration tests** where applicable.
 - Draft PRs can be used for **early feedback** on work-in-progress.
 
