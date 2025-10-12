@@ -11,14 +11,20 @@ Welcome to the wildex-app wiki! This wiki contains all the documentation, proces
 - [Branch Naming Conventions](Branch-Naming-Conventions) - Standardized naming for feature, bugfix, and other branches.
 - [Commit Naming Conventions](Commit-Naming-Conventions) - Standardized naming for commit messages.
 - [Scrum Roles Rotation](Scrum-Roles-Rotation) - How team members rotate between Scrum Master and Product Owner roles.
-- [App Versions Overview (Beta)](App-Versions-Overview) - General idea on how the app should progress over sprints
 
-### 2. Risk Planning
+### 2. App Development Guideline
+- [App Versions Overview (Beta)](App-Versions-Overview) - General idea on how the app should progress over sprints
+- [Data Classes Diagram](Data-Class-Diagrams) - A visual representation of the app's data model and class relationships.
+
+### 3. Risk Planning
 - [Risk Identification and Evaluation](Risk-Identification-and-Evaluation) - Potential risks and their assessments.
 
-### 3. Sprint Planning & Tracking
+### 4. Sprint Planning & Tracking
 - [Sprint Workflow and Responsibilities](Sprint-Workflow-and-Responsibilities) - Overview of sprint workflow and team roles.
 - [Sprint Overview](Sprint-Overview) - Links to all Sprints records.
+
+### 5.Milestone Documents
+- [M1](M1) - Required Documentation for the first project Milestone
 
 ---
 
