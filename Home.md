@@ -13,7 +13,6 @@ Welcome to the wildex-app wiki! This wiki contains all the documentation, proces
 - [Scrum Roles Rotation](Scrum-Roles-Rotation) - How team members rotate between Scrum Master and Product Owner roles.
 
 ### 2. App Development Guideline
-- [App Versions Overview (Beta)](App-Versions-Overview) - General idea on how the app should progress over sprints
 - [Data Classes Diagram](Data-Class-Diagrams) - A visual representation of the app's data model and class relationships.
 
 ### 3. Risk Planning
