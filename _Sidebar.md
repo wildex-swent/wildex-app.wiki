@@ -8,7 +8,6 @@
 - [Scrum Roles Rotation](Scrum-Roles-Rotation)
 
 ## 2. App Development Guideline
-- [App Versions Overview (Beta)](App-Versions-Overview) 
 - [Data Classes Diagram](Data-Class-Diagrams) 
 
 ## 3. Risk Planning
