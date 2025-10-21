@@ -24,6 +24,7 @@ Welcome to the wildex-app wiki! This wiki contains all the documentation, proces
 
 ### 5. Milestone Documents
 - [M1](M1) - Required Documentation for the first project Milestone
+- [M2](M2) - Required Documentation for the second project Milestone
 
 ---
 
