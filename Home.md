@@ -11,6 +11,7 @@ Welcome to the wildex-app wiki! This wiki contains all the documentation, proces
 - [Branch Naming Conventions](Branch-Naming-Conventions) - Standardized naming for feature, bugfix, and other branches.
 - [Commit Naming Conventions](Commit-Naming-Conventions) - Standardized naming for commit messages.
 - [Scrum Roles Rotation](Scrum-Roles-Rotation) - How team members rotate between Scrum Master and Product Owner roles.
+- [M2 Deliverables Checklist](M2-Deliverables-Checklist) - A checklist of all what we will need to submit for the next milestone
 
 ### 2. App Development Guideline
 - [Data Classes Diagram](Data-Class-Diagrams) - A visual representation of the app's data model and class relationships.
