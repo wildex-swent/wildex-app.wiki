@@ -6,6 +6,7 @@
 - [Branch Naming Conventions](Branch-Naming-Conventions) 
 - [Commit Naming Conventions](Commit-Naming-Conventions)
 - [Scrum Roles Rotation](Scrum-Roles-Rotation)
+- [M2 Deliverables Checklist](M2-Deliverables-Checklist) 
 
 ## 2. App Development Guideline
 - [Data Classes Diagram](Data-Class-Diagrams) 
