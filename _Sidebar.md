@@ -19,6 +19,7 @@
 
 ## 5. Milestone Documents
 - [M1](M1) 
+- [M2](M2)
 
 
 ---
