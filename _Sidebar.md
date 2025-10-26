@@ -17,7 +17,7 @@
 ## 4. Sprint Planning & Tracking
 - [Sprint Workflow and Responsibilities](Sprint-Workflow-and-Responsibilities) 
 - [Sprint Overview](Sprint-Overview)
-- [Needed Fixes and Improvements](Ongoing-Fixes-and-Improvements)
+- [Needed Fixes and Improvements](Needed-Fixes-and-Improvements)
 
 ## 5. Milestone Documents
 - [M1](M1) 
