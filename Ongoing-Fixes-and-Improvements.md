@@ -11,6 +11,7 @@ List of app improvements and fixes grouped by type of change, to keep track of w
 - [ ] Add a way to refresh the Home screen  
 - [ ] Add a way to refresh the Post screen  
 - [ ] Add a way to refresh the User screen  
+-> Remark: to implement automatic refreshes, we should modify the repositories and make them return `Flow<T>` instead of just `T`
 
 ### [Data & Models](#data--models)
 - [ ] Modify `Achievement` to include `tags`  
