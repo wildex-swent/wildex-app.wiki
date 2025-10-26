@@ -17,16 +17,16 @@
 ## 4. Sprint Planning & Tracking
 - [Sprint Workflow and Responsibilities](Sprint-Workflow-and-Responsibilities) 
 - [Sprint Overview](Sprint-Overview)
+- [Ongoing Fixes and Improvements](Ongoing-Fixes-and-Improvements)
 
 ## 5. Milestone Documents
 - [M1](M1) 
 - [M2](M2)
 
-
 ---
 ### Major Wiki updates
+- **[2025-10-26]** Added [Ongoing Fixes and Improvements](Ongoing-Fixes-and-Improvements)
 - **[2025-10-21]** Added a [Milestone Deliverables Checklist](Milestone-Deliverables-Checklist)
-- **[2025-10-10]** Updated [Code Review Process](Code-Review-Process) with new examples, clarified steps, and removed unnecessary content.
 ---
 
 [🏠 Home](Home)
