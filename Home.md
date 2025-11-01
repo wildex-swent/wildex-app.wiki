@@ -22,7 +22,6 @@ Welcome to the wildex-app wiki! This wiki contains all the documentation, proces
 ### 4. Sprint Planning & Tracking
 - [Sprint Workflow and Responsibilities](Sprint-Workflow-and-Responsibilities) - Overview of sprint workflow and team roles.
 - [Sprint Overview](Sprint-Overview) - Links to all Sprints records.
-- [Needed Fixes and Improvements](Needed-Fixes-and-Improvements) - List of ongoing bugs and UI improvements to fix across screens.
 
 ### 5. Milestone Documents
 - [M1](M1) - Required Documentation for the first project Milestone
