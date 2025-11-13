@@ -13,17 +13,14 @@ Welcome to the wildex-app wiki! This wiki contains all the documentation, proces
 - [Scrum Roles Rotation](Scrum-Roles-Rotation) - How team members rotate between Scrum Master and Product Owner roles.
 - [M2 Deliverables Checklist](Milestone-Deliverables-Checklist) - A checklist of all what we will need to submit for the next milestone
 
-### 2. App Development Guideline
-- [Data Classes Diagram](Data-Class-Diagrams) - A visual representation of the app's data model and class relationships.
-
-### 3. Risk Planning
+### 2. Risk Planning
 - [Risk Identification and Evaluation](Risk-Identification-and-Evaluation) - Potential risks and their assessments.
 
-### 4. Sprint Planning & Tracking
+### 3. Sprint Planning & Tracking
 - [Sprint Workflow and Responsibilities](Sprint-Workflow-and-Responsibilities) - Overview of sprint workflow and team roles.
 - [Sprint Overview](Sprint-Overview) - Links to all Sprints records.
 
-### 5. Milestone Documents
+### 4. Milestone Documents
 - [M1](M1) - Required Documentation for the first project Milestone
 - [M2](M2) - Required Documentation for the second project Milestone
 
