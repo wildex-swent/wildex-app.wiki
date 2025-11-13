@@ -8,17 +8,14 @@
 - [Scrum Roles Rotation](Scrum-Roles-Rotation)
 - [M2 Deliverables Checklist](Milestone-Deliverables-Checklist) 
 
-## 2. App Development Guideline
-- [Data Classes Diagram](Data-Class-Diagrams) 
-
-## 3. Risk Planning
+## 2. Risk Planning
 - [Risk Identification and Evaluation](Risk-Identification-and-Evaluation)
 
-## 4. Sprint Planning & Tracking
+## 3. Sprint Planning & Tracking
 - [Sprint Workflow and Responsibilities](Sprint-Workflow-and-Responsibilities) 
 - [Sprint Overview](Sprint-Overview)
 
-## 5. Milestone Documents
+## 4. Milestone Documents
 - [M1](M1) 
 - [M2](M2)
 
