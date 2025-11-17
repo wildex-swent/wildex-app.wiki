@@ -11,7 +11,8 @@ Welcome to the wildex-app wiki! This wiki contains all the documentation, proces
 - [Branch Naming Conventions](Branch-Naming-Conventions) - Standardized naming for feature, bugfix, and other branches.
 - [Commit Naming Conventions](Commit-Naming-Conventions) - Standardized naming for commit messages.
 - [Scrum Roles Rotation](Scrum-Roles-Rotation) - How team members rotate between Scrum Master and Product Owner roles.
-- [M2 Deliverables Checklist](Milestone-Deliverables-Checklist) - A checklist of all what we will need to submit for the next milestone
+- [M2 Deliverables Checklist](Milestone-Deliverables-Checklist) - A checklist of all what we will need to submit for the M2 milestone
+- [M3 Deliverables Checklist](Milestone-Deliverables-Checklist) - A checklist of all what we will need to submit for the M3 milestone
 
 ### 2. Risk Planning
 - [Risk Identification and Evaluation](Risk-Identification-and-Evaluation) - Potential risks and their assessments.
@@ -23,6 +24,7 @@ Welcome to the wildex-app wiki! This wiki contains all the documentation, proces
 ### 4. Milestone Documents
 - [M1](M1) - Required Documentation for the first project Milestone
 - [M2](M2) - Required Documentation for the second project Milestone
+- [M3](M3) - Required Documentation for the third project Milestone
 
 ---
 
