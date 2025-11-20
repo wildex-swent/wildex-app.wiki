@@ -16,6 +16,7 @@ Welcome to the wildex-app wiki! This wiki contains all the documentation, proces
 
 ### 2. Risk Planning
 - [Risk Identification and Evaluation](Risk-Identification-and-Evaluation) - Potential risks and their assessments.
+- [Bugs and Pending Features](Bugs-and-Pending-Features) - Current issues and missing features that may impact delivery.
 
 ### 3. Sprint Planning & Tracking
 - [Sprint Workflow and Responsibilities](Sprint-Workflow-and-Responsibilities) - Overview of sprint workflow and team roles.
