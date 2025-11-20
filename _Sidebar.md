@@ -11,6 +11,7 @@
 
 ## 2. Risk Planning
 - [Risk Identification and Evaluation](Risk-Identification-and-Evaluation)
+- [Bugs and Pending Features](Bugs-and-Pending-Features)
 
 ## 3. Sprint Planning & Tracking
 - [Sprint Workflow and Responsibilities](Sprint-Workflow-and-Responsibilities) 
