@@ -11,12 +11,10 @@ Welcome to the wildex-app wiki! This wiki contains all the documentation, proces
 - [Branch Naming Conventions](Branch-Naming-Conventions) - Standardized naming for feature, bugfix, and other branches.
 - [Commit Naming Conventions](Commit-Naming-Conventions) - Standardized naming for commit messages.
 - [Scrum Roles Rotation](Scrum-Roles-Rotation) - How team members rotate between Scrum Master and Product Owner roles.
-- [M2 Deliverables Checklist](M2-Deliverables-Checklist) - A checklist of all what we will need to submit for the M2 milestone
 - [M3 Deliverables Checklist](M3-Deliverables-Checklist) - A checklist of all what we will need to submit for the M3 milestone
 
 ### 2. Risk Planning
 - [Risk Identification and Evaluation](Risk-Identification-and-Evaluation) - Potential risks and their assessments.
-- [Bugs and Pending Features](Bugs-and-Pending-Features) - Current issues and missing features that may impact delivery.
 
 ### 3. Sprint Planning & Tracking
 - [Sprint Workflow and Responsibilities](Sprint-Workflow-and-Responsibilities) - Overview of sprint workflow and team roles.
@@ -32,7 +30,7 @@ Welcome to the wildex-app wiki! This wiki contains all the documentation, proces
 ### How to Use This Wiki
 1. Start with the **Process** pages to understand our coding standards and team workflows.  
 2. Check the [Scrum Roles Rotation](Scrum-Roles-Rotation) page to see if it’s your turn to be Scrum Master or Product Owner.  
-3. Review the [Next Milestone Checklist](Milestone-Deliverables-Checklist) to know what must be completed for the upcoming milestone.  
+3. Review the [Next Milestone Checklist](M3-Deliverables-Checklist) to know what must be completed for the upcoming milestone.  
 4. Visit [Risk Planning](Risk-Identification-and-Evaluation) to stay aware of potential challenges.  
 5. Check the [Sprint Overview](Sprint-Overview) for weekly records of **stand-ups**, **team retrospectives**, and **individual reflections**.  
 6. Keep this wiki updated with any new decisions or changes so it remains the team’s single source of truth.  
